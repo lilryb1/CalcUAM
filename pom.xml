@@ -64,7 +64,7 @@
                         <mutator>DEFAULTS</mutator>
                     </mutators>
                     <targetClasses>
-                        <param>calculator*</param>
+                        <param>calculator.*</param>
                     </targetClasses>
                 </configuration>
             </plugin>
